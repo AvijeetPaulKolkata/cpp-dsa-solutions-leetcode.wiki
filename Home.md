@@ -24,18 +24,3 @@ Here you can find the project roadmap, current status, coding conventions, and a
 - **Revisit flags:** Add concise notes such as `revisit with two-pointer; TODO: O(1) space` when a problem needs another pass.
 - **Topics:** Prefer official tags in the problem's Markdown when available; fallback heuristics handle untagged entries.
 
-## Automation & Workflow
-- Tracker updates run via `scripts/update_tracker.py`.
-- GitHub Actions supports both `on: push` and `workflow_dispatch` for manual re-syncs.
-
-## Roadmap
-- [ ] Expand topic coverage across Strings, Hash Tables, Sliding Window, Trees, Graphs, and DP
-- [ ] Add multiple approaches (brute force, better, optimal) where helpful for interview prep
-- [ ] Keep revisit queues clear before mock interviews and coding assessments
-- [ ] Add dedicated wiki pages for patterns and templates (e.g., Binary Search, Two Pointers, KMP)
-
-## Suggested Wiki Pages
-- `Home` — Overview, status, and roadmap
-- `Complexity-and-Notes-Guide` — `TC`/`SC` and `revisit` formatting rules
-- `Automation-and-Actions` — How `update_tracker.py` and workflows behave
-- `Interview-Checklist` — Quick revision list by topic
