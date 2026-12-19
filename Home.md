@@ -8,7 +8,6 @@ This space documents my C++ Data Structures & Algorithms practice, complexity co
 - **GitHub:** [AvijeetPaulKolkata](https://github.com/AvijeetPaulKolkata)
 - **Repository:** [cpp-dsa-solutions-leetcode](https://github.com/AvijeetPaulKolkata/cpp-dsa-solutions-leetcode)
 - **Email:** avijeetpaul100@gmail.com/avijeetpaul@icloud.com
-- **Phone:** +91-9038332435
 
 ## Project Overview
 - **Language:** C++
